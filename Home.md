@@ -9,6 +9,7 @@ Uses UIScrollView 5
 ----------------------
 Requirements total: 75
 ----------------------
+
 Completed Extra Credit 
 
 Uses pods for external libraries	5
